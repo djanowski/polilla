@@ -1,0 +1,25 @@
+{
+  "name": "polilla",
+  "version": "1.0.0",
+  "description": "Browser-assisted e-Konsulat passport waiting-list registration",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "PLAYWRIGHT_BROWSERS_PATH=0 tsx src/index.ts",
+    "submit": "PLAYWRIGHT_BROWSERS_PATH=0 tsx src/index.ts --submit",
+    "check": "tsc --noEmit",
+    "test": "node --import tsx --test src/config.test.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "@types/node": "^26.1.2",
+    "playwright": "^1.62.1",
+    "tsx": "^4.23.1",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2"
+  }
+}
